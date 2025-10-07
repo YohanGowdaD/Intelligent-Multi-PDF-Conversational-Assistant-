@@ -1,0 +1,12 @@
+streamlit
+py
+langchain
+python-dotenv
+faiss-cpu
+openai
+huggingface_hub
+langchain-community
+langchain-google-genai
+sentence-transformers
+PyPDF2
+langchain-huggingface
